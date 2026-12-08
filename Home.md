@@ -11,6 +11,7 @@ Music By Your Numbers provides users a way to import, search, organize, and rate
 # Technologies used: 
 - React
 - JavaScript
+- HTML
 - CSS
 - Node.js
 - Express.js
